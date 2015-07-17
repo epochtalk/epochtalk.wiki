@@ -17,29 +17,109 @@
 
 |                  |Read|Create|Edit|Edit Others|Delete|
 |------------------|:--:|:----:|:--:|:---------:|:----:|
-|**Categories**    |    |      |    |    N/A    |      |
-|**Boards**        |    |      |    |    N/A    |      |
+|**Categories**    |    |      |    |   `N/A`   |      |
+|**Boards**        |    |      |    |   `N/A`   |      |
 |**Threads**       |    |      |    |           |      |
 |**Posts**         |    |      |    |           |      |
-|**Reports**       |    |      |    |           | N/A  |
-|**Report Notes**  |    |      |    |    N/A    | N/A  |
-|**Forum Settings**|    |      |    |    N/A    | N/A  |
+|**Users**         |    |      |    |           |      |
+|**User's Roles**  |    |`N/A` |    |           |`N/A` |
+|**Reports**       |    |      |    |           |`N/A` |
+|**Report Notes**  |    |      |    |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A` |    |   `N/A`   |`N/A` |
 
 
 ##Default Roles w/ Permissions Grid
+Overview of default user roles provided with a stock installation of Epochtalk.
 
 ###Super Administrator
+Allows Full Access, can manipulate all features of the forum, modify any model.
+
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |  ✔  | ✔ |   `N/A`   | ✔   |
+|**Boards**        | ✔ |  ✔  | ✔ |   `N/A`   | ✔   |
+|**Threads**       | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Posts**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Users**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**User's Roles**  | ✔ |`N/A` | ✔ |    ✔     |`N/A` |
+|**Reports**       | ✔ |  ✔  | ✔ |    ✔     |`N/A` |
+|**Report Notes**  | ✔ |  ✔  | ✔ |   `N/A`   |`N/A` |
+|**Forum Settings**| ✔ |`N/A`| ✔ |   `N/A`   |`N/A` |
 
 ###Administrator
+Similar to Super Admininistrator, but restricts access to Forum Settings. Cannot modify Super Administrators or Website/Forum configurations.
+
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |  ✔  | ✔ |   `N/A`   | ✔   |
+|**Boards**        | ✔ |  ✔  | ✔ |   `N/A`   | ✔   |
+|**Threads**       | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Posts**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Users**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**User's Roles**  | ✔ |`N/A` | ✔ |    ✔     |`N/A` |
+|**Reports**       | ✔ |  ✔  | ✔ |    ✔     |`N/A` |
+|**Report Notes**  | ✔ |  ✔  | ✔ |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A`|    |   `N/A`   |`N/A` |
 
 ###Global Moderator
+Allows moderation of all boards on forum. 
+
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |      |    |   `N/A`   |      |
+|**Boards**        | ✔ |      |    |   `N/A`   |      |
+|**Threads**       | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Posts**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Users**         | ✔ |  ✔  | ✔ |          |     |
+|**User's Roles**  | ✔ |`N/A` |   |          |`N/A` |
+|**Reports**       | ✔ |  ✔  | ✔ |    ✔     |`N/A` |
+|**Report Notes**  | ✔ |  ✔  | ✔ |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A`|    |   `N/A`   |`N/A` |
 
 ###Moderator
+Allows moderation of specific boards of the forum.
+
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |      |    |   `N/A`   |      |
+|**Boards**        | ✔ |      |    |   `N/A`   |      |
+|**Threads**       | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Posts**         | ✔ |  ✔  | ✔ |    ✔     | ✔   |
+|**Users**         | ✔ |  ✔  | ✔ |          |     |
+|**User's Roles**  | ✔ |`N/A` |   |          |`N/A` |
+|**Reports**       | ✔ |  ✔  | ✔ |    ✔     |`N/A` |
+|**Report Notes**  | ✔ |  ✔  | ✔ |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A`|    |   `N/A`   |`N/A` |
 
 ###User
+Allows for content creation on the forum.
+
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |      |    |   `N/A`   |      |
+|**Boards**        | ✔ |      |    |   `N/A`   |      |
+|**Threads**       | ✔ |  ✔  | ✔ |            |     |
+|**Posts**         | ✔ |  ✔  | ✔ |          |     |
+|**Users**         | ✔ |  ✔  | ✔ |          |     |
+|**User's Roles**  | ✔ |`N/A` |   |          |`N/A` |
+|**Reports**       |    |  ✔  |   |          |`N/A` |
+|**Report Notes**  |    |     |    |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A`|    |   `N/A`   |`N/A` |
 
 ###Visitor (No Role)
+Read only access to the forum.
 
+|                  |Read|Create|Edit|Edit Others|Delete|
+|------------------|:--:|:----:|:--:|:---------:|:----:|
+|**Categories**    | ✔ |      |    |   `N/A`   |      |
+|**Boards**        | ✔ |      |    |   `N/A`   |      |
+|**Threads**       | ✔ |      |    |            |     |
+|**Posts**         | ✔ |      |    |          |     |
+|**Users**         | ✔ |  ✔  |    |          |     |
+|**User's Roles**  | ✔ |`N/A` |    |          |`N/A` |
+|**Reports**       |    |     |     |          |`N/A` |
+|**Report Notes**  |    |     |     |   `N/A`   |`N/A` |
+|**Forum Settings**|    |`N/A`|     |   `N/A`   |`N/A` |
 
 ##Special Considerations
 
