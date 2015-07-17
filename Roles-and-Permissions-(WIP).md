@@ -1,5 +1,3 @@
-##Roles and Permissions Design for Epochtalk (WIP)
-
 ### Table of Contents
 * [Permissions Grid](#permissions-grid)
 * [Default Roles w/ Permissions Grid](#default-roles-w-permissions-grid)
