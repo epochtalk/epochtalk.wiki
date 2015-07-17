@@ -8,11 +8,11 @@
 	* [Global Moderator](#global-moderator)
 	* [Moderator](#moderator)
 	* [User](#user)
-	* [Vistor (No Role)](#vistor-no-role)
+	* [Visitor (No Role)](#visitor-no-role)
 * [Special Considerations](#special-considerations)
 	* [How to Restrict Access to Boards Based on Role](#how-to-restrict-access-to-boards-based-on-role)
 	* [How to Restrict Actions Performed on Users with Higher Roles](#how-to-restrict-actions-performed-on-users-with-higher-roles)
-	* [How to Implement Customizeable Roles in the Future](#how-to-implement-customizeable-roles-in-the-future)
+	* [How to Implement Customizable Roles in the Future](#how-to-implement-customizable-roles-in-the-future)
 	* [How to Implement User Groups in the Future](#how-to-implement-user-groups-in-the-future)
 	
 ##Permissions Grid
@@ -52,8 +52,8 @@ This section discusses how we plan to handle restricting access to boards based 
 ###How to Restrict Actions Performed on Users with Higher Roles
 This section discusses how we plan on restricting users of the same/higher roles from modifying content created by each other.
 
-###How to Implement Customizeable Roles in the Future
-This section discusses how we plan to implement customizeable roles which can be assigned to users. This includes plans for how to set custom permissions on a newly created role.
+###How to Implement Customizable Roles in the Future
+This section discusses how we plan to implement customizable roles which can be assigned to users. This includes plans for how to set custom permissions on a newly created role.
 
 
 ###How to Implement User Groups in the Future
