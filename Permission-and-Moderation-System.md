@@ -17,7 +17,7 @@ A permission is a either a boolean or a JavaScript object that defines whether a
 
 **SamePriority** is the same as it's counterpart, **lowerPriority** but allows the action to be carried out against users with the same level of privilege. 
 
-For example:
+Example Permission:
 
 ```
 users: {
@@ -41,8 +41,11 @@ users: {
 
 ### User Roles ###
 
-A user role is basically a collection of permissions tied together under a specific name or lookup value. It also includes other properties like id, description, and priority. This allows the role to be searched for efficiently and to be ranked as needed. For example: 
+A user role is basically a collection of permissions tied together under a specific name or lookup value. It also includes other properties like id, description, hightlightColor, and priority. This allows the role to be searched for efficiently and to be ranked as needed. The highlightColor specifically designates which color a user's post should be highlighted with. This allows for posts from admins and others to be highly visible throughout the forum.  
 
+One thing to note is that although this document and other refer to one priority having a higher or more privileged than another role's priority, role priorities are actually zero based and zero having the "highest" value. Thus ```priority: 0``` is the highest priority and ```priority: (1 - inifinity)``` are all lower than ```priority: 0```.
+
+Example role:
 ```
 roles.user = {
   id: 'edcd8f77-ce34-4433-ba85-17f9b17a3b60',
@@ -83,6 +86,8 @@ roles.user = {
 ### Route ACL ###
 
 A route ACL is a JavaScript object that links a permission to a route. For example: 
+
+Example route ACL:
 
 ```
 // - /api/boards route
@@ -158,3 +163,12 @@ For each role, the ```boards.allCategories``` permission is pulled from each rol
 ```
 
 Then, all values in the array is checked for truthiness, which resolves to _true_. Because the final value is true, the route will continue to process the route logic. If the value had resolved to _false_, then an error would have been thrown and all further processing would be halted. The error is then returned to the user. 
+
+
+## Moderation ##
+
+The Moderation system is a separate system but functionally tied to the Permission system. The moderation system is essentially a table that keeps track of which users are moderators for specific boards. Under the 'Management' tab in the admin view, each board has a icon that allows the administrator to add a user to the board as a moderator. 
+
+Although this adds the user to the list of moderators for a particular board, it **does not** assign the moderator permission set to the user. This must be done manually for now. The main reason for this is because the permission system no longer relies on a specific "moderator" role name. Thus it is difficult for the system to figure out which role to assign to new moderators, especially if there are multiple "moderator" type roles in the system. 
+
+The shining light out of all of this is that if an administrator does add a user to the list of moderators to a board but that user doesn't not have any moderation like permissions, the user is informed and a link to the permission page is also shown. 
