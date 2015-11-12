@@ -43,7 +43,7 @@ users: {
 
 A user role is basically a collection of permissions tied together under a specific name or lookup value. It also includes other properties like id, description, hightlightColor, and priority. This allows the role to be searched for efficiently and to be ranked as needed. The highlightColor specifically designates which color a user's post should be highlighted with. This allows for posts from admins and others to be highly visible throughout the forum.  
 
-One thing to note is that although this document and other refer to one priority having a higher or more privileged than another role's priority, role priorities are actually zero based and zero having the "highest" value. Thus ```priority: 0``` is the highest priority and ```priority: (1 - inifinity)``` are all lower than ```priority: 0```.
+One thing to note is that although this document and other refer to one priority having a higher or more privileged than another role's priority, role priorities are actually zero based with zero having the "highest" value. Thus ```priority: 0``` is the highest priority and ```priority: (1 - inifinity)``` are all lower than ```priority: 0```.
 
 Example role:
 ```
